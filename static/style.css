@@ -1,0 +1,149 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+  color: #000;
+}
+
+header {
+  background: #333;
+  color: #fff;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header .logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #8cc63f;
+  display: flex;
+  align-items: center;
+}
+
+header .logo span {
+  color: black;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.hero img {
+  width: 100%;
+  height: auto;
+}
+
+.section {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.section h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.about-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 0 20px;
+}
+
+.about-box {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+}
+
+.about-box img {
+  width: 100%;
+  height: auto;
+}
+
+.highlight {
+  background-color: #d7f4d1;
+  padding: 10px;
+  font-size: 14px;
+}
+
+/* --- CTA Section Fix --- */
+.cta {
+  background: #eee;
+  padding: 40px 20px;
+  text-align: center;
+  min-height: 200px; /* ensures enough space */
+}
+
+.cta h2 {
+  margin-bottom: 10px;
+  font-size: 28px;
+  line-height: 1.4;
+  word-wrap: break-word;
+}
+
+.cta p {
+  margin-bottom: 20px;
+}
+
+.cta button {
+  background: #8cc63f;
+  border: 2px solid #333;
+  padding: 10px 20px;
+  font-size: 18px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+footer {
+  background: #f1f1f1;
+  padding: 20px;
+  text-align: center;
+}
+
+footer .footer-links {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  margin: 20px 0;
+}
+
+footer .footer-links div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+footer a {
+  text-decoration: none;
+  color: #000;
+  font-size: 14px;
+}
+
+footer p {
+  font-size: 12px;
+  color: #555;
+}
+
+/* --- Mobile adjustments --- */
+@media (max-width: 600px) {
+  .section h2 {
+    font-size: 22px;
+  }
+
+  .cta h2 {
+    font-size: 22px;
+  }
+
+  nav a {
+    font-size: 16px;
+  }
+}
